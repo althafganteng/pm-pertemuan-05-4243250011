@@ -98,5 +98,18 @@ Dalam pengerjaan tugas ini, AI (ChatGPT) digunakan sebagai alat bantu untuk mema
 
 ---
 
+## Validasi Project
 
+Project telah diperiksa menggunakan perintah `flutter analyze`.
+
+Hasil pemeriksaan:
+- Tidak ditemukan masalah pada kode.
+- Struktur project berhasil dianalisis.
+- Aplikasi siap untuk dijalankan dan diuji.
+
+## Teknologi
+
+- Flutter
+- Dart
+- Material Design
 
